@@ -255,7 +255,7 @@
 
 ## Python 
 
-- [LayoutXML/Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check) - Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed
+- [LayoutXML/Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check) - Check whether Umber Finch, Glistening Summit or Sift ran in Claude Desktop on your computer
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) - Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what you
 - [want2bet/BobTheSkull5](https://github.com/want2bet/BobTheSkull5) - 5th reincarnation of Bob The Skull
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) - A skill to stop your coding agent from burying the answer. ADHD-friendly output.
