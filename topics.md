@@ -45,6 +45,7 @@
 - [cpp](#cpp)
 - [csharp](#csharp)
 - [css](#css)
+- [data](#data)
 - [data-analysis](#data-analysis)
 - [data-engineering](#data-engineering)
 - [data-science](#data-science)
@@ -337,7 +338,7 @@
 
 ## claude 
 
-- [LayoutXML/Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check) - Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed
+- [LayoutXML/Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check) - Check whether Umber Finch, Glistening Summit or Sift ran in Claude Desktop on your computer
 - [langgptai/awesome-claude-prompts](https://github.com/langgptai/awesome-claude-prompts) - This repo includes Claude prompt curation to use Claude better.
 - [JerryZLiu/Dayflow](https://github.com/JerryZLiu/Dayflow) - The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first.
 
@@ -421,6 +422,10 @@
 - [callum-hart/immutable-styles](https://github.com/callum-hart/immutable-styles) - A library for styling web interfaces with a focus on predictability and robustness. It uses immutability to remove side effects often tied to CSS, allowing UI bugs to be caught ahead of time!
 - [ankythshukla/underexpress](https://github.com/ankythshukla/underexpress) - A free, responsive, ready to use website ui kit, built with bootstrap 4.
 - [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) - Coding articles to level up your development skills
+
+## data 
+
+- [LayoutXML/Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check) - Check whether Umber Finch, Glistening Summit or Sift ran in Claude Desktop on your computer
 
 ## data-analysis 
 
@@ -1015,7 +1020,7 @@
 
 ## privacy 
 
-- [LayoutXML/Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check) - Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed
+- [LayoutXML/Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check) - Check whether Umber Finch, Glistening Summit or Sift ran in Claude Desktop on your computer
 - [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 - [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - A list of Free Software network services and web applications which can be hosted on your own servers
 
